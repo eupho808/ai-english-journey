@@ -1,0 +1,5 @@
+# This file is a placeholder. Run:
+#   pip-compile requirements.in -o requirements.txt
+# after Docker environment is ready.
+# For now, install directly from requirements.in.
+-r requirements.in
